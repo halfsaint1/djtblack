@@ -45,7 +45,7 @@ export default function Hero() {
         <div className="absolute inset-y-0 right-0 w-[22%] bg-linear-to-l from-ink to-transparent" />
       </div>
 
-      <div className="shell relative z-10 flex min-h-[100dvh] flex-col items-center justify-end pb-3 pt-36 text-center md:pb-5 md:pt-44">
+      <div className="shell relative z-10 flex min-h-[100dvh] flex-col items-center justify-end pb-12 pt-36 text-center md:pb-16 md:pt-44">
         <h1 className="font-hero w-full max-w-none translate-y-8 text-[clamp(2.4rem,6.4vw,5.4rem)] font-normal uppercase leading-[0.9] tracking-[0.06em] text-ivory">
           {hero.title.map((line, index) => (
             <span key={line} className="block overflow-hidden whitespace-nowrap pb-[0.03em]">
